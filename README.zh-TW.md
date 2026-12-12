@@ -179,4 +179,4 @@ pottokao@gmail.com
 
 ## 相關專案
 
-姊妹專案：Dual-Head Dragon Med (DHD-Med)，https://github.com/pottokao-dotcom/Dual-Head-Dragon-Med（即將公開）。
+姊妹專案：Dual-Head Dragon Med (DHD-Med)，https://github.com/pottokao-dotcom/Dual-Head-Dragon-Med。
