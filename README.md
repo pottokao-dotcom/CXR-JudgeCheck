@@ -178,4 +178,4 @@ pottokao@gmail.com
 
 ## Related project
 
-Companion project: Dual-Head Dragon Med (DHD-Med), https://github.com/pottokao-dotcom/Dual-Head-Dragon-Med.
+Companion project: DHD-MedImage (Dual-Head Dragon MedImage), https://github.com/pottokao-dotcom/DHD-MedImage.
