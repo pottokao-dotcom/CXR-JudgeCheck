@@ -1,0 +1,9 @@
+Leading-prompt control (normal films, old prompt that names the target): {'cxr_01_normal': {'scored_4_or_more': 36, 'n': 40}, 'cxr_03_effusion_right': {'scored_4_or_more': 33, 'n': 40}, 'cxr_05_pneumothorax_right': {'scored_4_or_more': 37, 'n': 40}}
+512 effusion: caught 39/60 false_alarm 3/80 side_correct 34/38 AUROC 0.965 top_choice_positive 40/60 threshold 0.4860 -> NOT_ALLOWED_TO_JUDGE
+512 pneumothorax: caught 48/60 false_alarm 3/80 side_correct 40/49 AUROC 0.968 top_choice_positive 37/60 threshold 0.0341 -> NOT_ALLOWED_TO_JUDGE
+512 cardiomegaly: caught 32/60 false_alarm 5/80 side_correct 0/0 AUROC 0.909 top_choice_positive 30/60 threshold 0.3617 -> NOT_ALLOWED_TO_JUDGE
+512 nodule: caught 27/60 false_alarm 5/80 side_correct 16/30 AUROC 0.836 top_choice_positive 13/60 threshold 0.0043 -> NOT_ALLOWED_TO_JUDGE
+1024 effusion: caught 48/60 false_alarm 3/80 side_correct 42/47 AUROC 0.969 top_choice_positive 49/60 threshold 0.3564 -> NOT_ALLOWED_TO_JUDGE
+1024 pneumothorax: caught 49/60 false_alarm 4/80 side_correct 39/46 AUROC 0.976 top_choice_positive 45/60 threshold 0.4274 -> NOT_ALLOWED_TO_JUDGE
+1024 cardiomegaly: caught 33/60 false_alarm 5/80 side_correct 0/0 AUROC 0.907 top_choice_positive 33/60 threshold 0.4617 -> NOT_ALLOWED_TO_JUDGE
+1024 nodule: caught 25/60 false_alarm 2/80 side_correct 19/28 AUROC 0.860 top_choice_positive 16/60 threshold 0.0654 -> NOT_ALLOWED_TO_JUDGE

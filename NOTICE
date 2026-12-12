@@ -1,0 +1,28 @@
+CXR-JudgeCheck
+Copyright 2026 the CXR-JudgeCheck authors
+
+Licensed under the Apache License, Version 2.0. See the file LICENSE.
+
+Not a medical device. Research tool for testing vision-language model judges;
+not for clinical diagnosis, treatment or any medical decision.
+
+Data
+----
+The exam uses chest X-ray images from NIH ChestX-ray14, provided by the
+NIH Clinical Center and available at
+    https://nihcc.app.box.com/v/ChestXray-NIHCC
+The images are NOT redistributed in this repository; they are fetched by
+judge/fetch_exam_images.py and checked against the sha256 values in
+exam/exam_files.json. Please cite:
+    Wang X, Peng Y, Lu L, Lu Z, Bagheri M, Summers RM. ChestX-ray8:
+    Hospital-scale Chest X-ray Database and Benchmarks on Weakly-Supervised
+    Classification and Localization of Common Thorax Diseases. IEEE CVPR 2017,
+    pp. 3462-3471.
+
+MedGemma 2 (Google)
+-------------------
+MedGemma 2, used to produce the reference result in
+reference_results/medgemma2_26b_q4/, is NOT included in or redistributed by
+this project. Users who want to run it must obtain and use it under Google's
+Health AI Developer Foundations Terms of Use:
+    https://developers.google.com/health-ai-developer-foundations/terms

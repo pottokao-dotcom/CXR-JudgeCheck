@@ -1,0 +1,10 @@
+# exam images (fetched by judge/fetch_exam_images.py, not redistributed)
+img/
+
+# Python
+__pycache__/
+*.pyc
+
+# answer outputs from your own runs (the reference answers are tracked)
+answers*.jsonl
+!reference_results/**/answers.jsonl
